@@ -1,0 +1,14 @@
+LANDING PAGE — INGLÊS DO ZERO DEPOIS DOS 50
+
+Arquivos:
+- index.html: estrutura e conteúdo da página.
+- styles.css: identidade visual, layout e responsividade.
+
+ANTES DE PUBLICAR:
+1. Abra index.html no navegador para visualizar.
+2. No index.html, procure COLE_AQUI_SEU_LINK_KIWIFY e substitua pelo link real do checkout.
+3. As duas páginas de prévia são exemplos ilustrativos de layout, não páginas copiadas do PDF. Substitua-as por imagens reais do material antes de anunciar.
+4. O mockup da capa é feito em HTML/CSS. Se tiver uma capa final, podemos substituir por uma imagem real.
+5. Publique os dois arquivos juntos no mesmo diretório para que o CSS seja carregado.
+
+A página não está publicada na internet ainda. É necessário hospedar os arquivos para obter uma URL pública.
