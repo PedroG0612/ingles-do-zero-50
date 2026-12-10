@@ -28,3 +28,6 @@ footer{background:#04200e}
 .bundle-card h3{font-size:16px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.2px}
 .bundle-card p{font-size:13.5px;line-height:1.5;color:#333}
 @media(max-width:700px){.bundle-grid{max-width:400px;gap:16px;padding:0 16px}.bundle-card .mini-page{padding:16px}.bundle-card .mini-page b{font-size:23px;margin:10px 0 8px}.card-body{padding:14px 16px 18px}}
+.price-guarantee{margin:14px 0 0;padding:10px 12px;border:2px dashed #0bb04a;border-radius:8px;background:#f2fbf5;font-size:13px;line-height:1.4;color:#24402f}.price-guarantee b{display:block;color:#08843a;font-size:14px;font-weight:900;letter-spacing:.5px;margin-bottom:2px}
+.guarantee-box{border:3px dashed #0bb04a;border-radius:16px;background:#f6fcf8}
+.seal{width:118px;height:118px;margin:0 auto 18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2ee66f,#0a8f3a 70%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 6px #fff,0 0 0 9px #0bb04a,0 10px 24px #0a8f3a55}.seal b{font-size:48px;line-height:1;font-weight:900}.seal span{font-size:10px;line-height:1.2;font-weight:900;letter-spacing:1px;text-align:center}
